@@ -5,6 +5,7 @@ Currently learning Python, Streamlit, and front-end web development while buildi
 ## Featured Projects
 
 🎮 [Tic Tac Toe](https://jpleschar.github.io/tic-tac-toe/)
+"A Progressive Web App (PWA) featuring installability and offline capability through a Service Worker."
 
 🚢 [Battleship Game](https://jpleschar.github.io/battleship-game/)
 
