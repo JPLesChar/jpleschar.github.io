@@ -10,7 +10,7 @@ Currently learning Python, Streamlit, and front-end web development while buildi
 🚢 [Battleship Game](https://jpleschar.github.io/battleship-game/)
 
 ♟️ [Magnetic Chess Set](https://magnetic-chess-set.ai.studio/)
-"A Google AI Studio Vibe coding experiment"
+"A Google AI Studio vibe coding experiment"
 
 ✨ [Animated Kaleidoscope](https://jpleschar.github.io/animated-kaleidoscope/)
 
