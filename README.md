@@ -1,9 +1,7 @@
 # PORTFOLIO
-
 Currently learning Python, Streamlit, and front-end web development while building practical AI-assisted applications.
 
 ## Featured Projects
-
 🎮 [Tic Tac Toe](https://jpleschar.github.io/tic-tac-toe/)
 "A Progressive Web App (PWA) featuring installability and offline capability through a Service Worker."
 
@@ -20,9 +18,7 @@ Currently learning Python, Streamlit, and front-end web development while buildi
 
 
 ## Technologies
-
-- Python (currently learning)
-- Streamlit
+- Python / Streamlit
 - HTML/CSS/JS
 - GitHub / VS Code
 - AI-assisted development
