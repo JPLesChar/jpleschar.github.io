@@ -6,6 +6,7 @@ Currently learning Python, Streamlit, and front-end web development while buildi
 "A Progressive Web App (PWA) featuring installability and offline capability through a Service Worker."
 
 🚢 [Battleship Game](https://jpleschar.github.io/battleship-game/)
+"A Progressive Web App (PWA) featuring installability and offline capability through a Service Worker."
 
 ♟️ [Magnetic Chess Set](https://magnetic-chess-set.ai.studio/)
 "A Google AI Studio vibe coding experiment"
