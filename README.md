@@ -15,6 +15,7 @@ Currently learning Python, Streamlit, and front-end web development while buildi
 "Applications supporting chess player management and club activities"
 
 
+### Python training
 ✨ [Animated Kaleidoscope](https://jpleschar.github.io/animated-kaleidoscope/)
 
 ✊ ✋ ✌️  [Rock Paper Scissors](https://rock-paper-sciapprs-idzbbu35r92efmcnfbheru.streamlit.app/)
