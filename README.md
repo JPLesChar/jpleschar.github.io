@@ -1,7 +1,7 @@
 # PORTFOLIO
 Currently learning Python, Streamlit, and front-end web development while building practical AI-assisted applications.
 
-##🟨 JavaScript Projects
+## 🟨 JavaScript Projects
 ### Progressive Web Apps (PWA) featuring installability without downloading and offline capability through a Service Worker
 🎮 [Tic Tac Toe](https://jpleschar.github.io/tic-tac-toe)
 🚢 [Battleship Game](https://jpleschar.github.io/deep-sea-command)
@@ -16,7 +16,7 @@ Currently learning Python, Streamlit, and front-end web development while buildi
 "Applications supporting chess player management and club activities"
 
 
-##🐍 Python Projects
+## 🐍 Python Projects
 ✨ [Animated Kaleidoscope](https://jpleschar.github.io/animated-kaleidoscope/)
 
 ✊ ✋ ✌️  [Rock Paper Scissors](https://rock-paper-sciapprs-idzbbu35r92efmcnfbheru.streamlit.app/)
