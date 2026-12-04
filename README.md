@@ -8,8 +8,11 @@ Currently learning Python, Streamlit, and front-end web development while buildi
 🔘 [Orbital Pinball Game](https://orbital-vanguard-pinball.ai.studio)
 
 
-♟️ [Magnetic Chess Set](https://magnetic-chess-set.ai.studio/)
-"A Google AI Studio vibe coding experiment"
+♟️ [Magnetic Chess Set](https://magnetic-chess-set.ai.studio)
+"A Chess Set on your smartphone"
+
+♔📊 [Unofficial Chess ELO Rating Calculator](https://jpleschar.github.io/chess-elo-rating)
+
 
 ✨ [Animated Kaleidoscope](https://jpleschar.github.io/animated-kaleidoscope/)
 
