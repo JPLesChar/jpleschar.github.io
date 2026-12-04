@@ -1,12 +1,10 @@
 # PORTFOLIO
 Currently learning Python, Streamlit, and front-end web development while building practical AI-assisted applications.
 
-## Featured Projects
-🎮 [Tic Tac Toe](https://jpleschar.github.io/tic-tac-toe/)
-"A Progressive Web App (PWA) featuring installability and offline capability through a Service Worker."
-
-🚢 [Battleship Game](https://jpleschar.github.io/battleship-game/)
-"A Progressive Web App (PWA) featuring installability and offline capability through a Service Worker."
+## Progressive Web Apps (PWA) featuring installability without downloading and offline capability through a Service Worker
+🎮 [Tic Tac Toe](https://jpleschar.github.io/tic-tac-toe)
+🚢 [Battleship Game](https://jpleschar.github.io/deep-sea-command)
+    [Pinball game](https://jpleschar.github.io/pinball-game)
 
 ♟️ [Magnetic Chess Set](https://magnetic-chess-set.ai.studio/)
 "A Google AI Studio vibe coding experiment"
