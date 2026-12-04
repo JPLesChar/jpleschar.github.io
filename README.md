@@ -17,7 +17,8 @@ Currently learning Python, Streamlit, and front-end web development while buildi
 
 
 ## 🐍 Python Projects
-🟨 [CHESS 4-Board Team Match Setup](https://jqivwksvbq3qtzxmldhy4g.streamlit.app)
+♟️⚔️♟️[CHESS 4-Board Team Match Setup](https://jqivwksvbq3qtzxmldhy4g.streamlit.app)
+"Visual representation of the written rules for team match board assignments"
 
 ✨ [Animated Kaleidoscope](https://jpleschar.github.io/animated-kaleidoscope/)
 
