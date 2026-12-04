@@ -4,7 +4,9 @@ Currently learning Python, Streamlit, and front-end web development while buildi
 ## Progressive Web Apps (PWA) featuring installability without downloading and offline capability through a Service Worker
 🎮 [Tic Tac Toe](https://jpleschar.github.io/tic-tac-toe)
 🚢 [Battleship Game](https://jpleschar.github.io/deep-sea-command)
-🔘 [Pinball game](https://jpleschar.github.io/pinball-game)
+⚪ [Neon Pinball Game](https://jpleschar.github.io/pinball-game)
+🔘 [Orbital Pinball Game](https://orbital-vanguard-pinball.ai.studio)
+
 
 ♟️ [Magnetic Chess Set](https://magnetic-chess-set.ai.studio/)
 "A Google AI Studio vibe coding experiment"
