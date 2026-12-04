@@ -12,6 +12,7 @@ Currently learning Python, Streamlit, and front-end web development while buildi
 "A Chess Set on your smartphone"
 
 ♔📊 [Unofficial Chess ELO Rating Calculator](https://jpleschar.github.io/chess-elo-rating)
+"Applications supporting chess player management and club activities"
 
 
 ✨ [Animated Kaleidoscope](https://jpleschar.github.io/animated-kaleidoscope/)
