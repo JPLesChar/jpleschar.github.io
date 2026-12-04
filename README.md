@@ -18,6 +18,7 @@ Currently learning Python, Streamlit, and front-end web development while buildi
 ✨ [Animated Kaleidoscope](https://jpleschar.github.io/animated-kaleidoscope/)
 
 ✊ ✋ ✌️  [Rock Paper Scissors](https://rock-paper-sciapprs-idzbbu35r92efmcnfbheru.streamlit.app/)
+"A Python/Streamlit classic for beginners developers"
 
 
 
