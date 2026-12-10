@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -154,6 +155,7 @@
     }
   </style>
 </head>
+
 <body>
   <header>
     <h1>JPLESCHAR GAME COLLECTION</h1>
@@ -165,12 +167,8 @@
     <article class="card">
       <div>
         <div class="card-top">
-          <img
-            class="thumb"
-            src="./thunderball-recreation/icon-192.png"
-            alt="Thunderball icon"
-            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-          />
+          <img class="thumb" src="./thunderball-recreation/icon-192.png" alt="Thunderball icon"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
           <div class="thumb" style="display:none;">TB</div>
           <div>
             <h2>THUNDERBALL!</h2>
@@ -185,26 +183,86 @@
       <a class="play-btn" href="./thunderball-recreation/">PLAY GAME</a>
     </article>
 
-    <!-- GAME 2 TEMPLATE (Duplicate this block for each game) -->
+    <!-- GAME 2: PINBALL GAME -->
     <article class="card">
       <div>
         <div class="card-top">
-          <div class="thumb">GAME 2</div>
+          <img class="thumb" src="./pinball-game/icon-192.png" alt="Pinball Game icon"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="thumb" style="display:none;">PB</div>
           <div>
-            <h2>YOUR NEXT GAME</h2>
-            <span class="tag">BROWSER GAME</span>
+            <h2>PINBALL GAME</h2>
+            <span class="tag">PINBALL • BROWSER</span>
           </div>
         </div>
         <p class="desc">
-          Short description of your second game, controls, and inspiration.
+          Fast-paced browser pinball table built with HTML5 Canvas and responsive desktop and mobile controls.
         </p>
       </div>
-      <a class="play-btn" href="./your-second-repo-name/">PLAY GAME</a>
+      <a class="play-btn" href="./pinball-game/">PLAY GAME</a>
     </article>
+
+    <!-- GAME 3: TIC-TAC-TOE -->
+    <article class="card">
+      <div>
+        <div class="card-top">
+          <img class="thumb" src="./tic-tac-toe/icon-192.png" alt="Tic-Tac-Toe icon"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="thumb" style="display:none;">XO</div>
+          <div>
+            <h2>TIC-TAC-TOE</h2>
+            <span class="tag">STRATEGY • CLASSIC</span>
+          </div>
+        </div>
+        <p class="desc">
+          Classic three-in-a-row strategy game optimized for quick matches on desktop or mobile.
+        </p>
+      </div>
+      <a class="play-btn" href="./tic-tac-toe/">PLAY GAME</a>
+    </article>
+
+    <!-- GAME 4: DEEP SEA COMMAND -->
+    <article class="card">
+      <div>
+        <div class="card-top">
+          <img class="thumb" src="./deep-sea-command/icon-192.png" alt="Deep Sea Command icon"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="thumb" style="display:none;">DS</div>
+          <div>
+            <h2>DEEP SEA COMMAND</h2>
+            <span class="tag">ACTION • OCEAN</span>
+          </div>
+        </div>
+        <p class="desc">
+          Command the depths in this browser-based underwater action game built for desktop and touch screens.
+        </p>
+      </div>
+      <a class="play-btn" href="./deep-sea-command/">PLAY GAME</a>
+    </article>
+  </main>
+
+
+  <!-- GAME 2 TEMPLATE (Duplicate this block for each game) -->
+  <article class="card">
+    <div>
+      <div class="card-top">
+        <div class="thumb">GAME 2</div>
+        <div>
+          <h2>YOUR NEXT GAME</h2>
+          <span class="tag">BROWSER GAME</span>
+        </div>
+      </div>
+      <p class="desc">
+        Short description of your second game, controls, and inspiration.
+      </p>
+    </div>
+    <a class="play-btn" href="./your-second-repo-name/">PLAY GAME</a>
+  </article>
   </main>
 
   <footer>
     Built for the web • Tap any game to play in your browser
   </footer>
 </body>
+
 </html>
