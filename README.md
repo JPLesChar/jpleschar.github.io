@@ -25,11 +25,15 @@ Currently learning Python, Streamlit, and front-end web development while buildi
 ✊ ✋ ✌️  [Rock Paper Scissors](https://rock-paper-sciapprs-idzbbu35r92efmcnfbheru.streamlit.app/)
 "A Python/Streamlit classic for beginners developers"
 
-
-
-
 ## Technologies
 - Python / Streamlit
 - HTML/CSS/JS
 - GitHub / VS Code
 - AI-assisted development
+
+# Browser Game Collection
+
+A curated collection of original browser games and retro tributes built with vanilla HTML5 Canvas, JavaScript, and Web Audio — designed for instant play on desktop and mobile devices.
+
+**Play the Full Collection Live:** 
+[https://jpleschar.github.io/](https://jpleschar.github.io/)
