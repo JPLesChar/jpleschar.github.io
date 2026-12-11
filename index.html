@@ -288,10 +288,10 @@
   <!-- GAME 3: TIC-TAC-TOE -->
   <article class="card">
     <div>
-      <div class="thumb">
-        <img src="YOUR_EXISTING_XO_SRC" alt="Tic-Tac-Toe icon" width="56" height="56"
+      <div class="thumb" style="width:56px;height:56px;flex-shrink:0;overflow:hidden;">
+        <img src="./tic-tac-toe/icon.svg" alt="Tic-Tac-Toe icon" width="56" height="56"
           style="width:56px;height:56px;object-fit:cover;border-radius:10px;display:block;"
-          onerror="this.parentElement.textContent='XO'">
+          onerror="this.style.display='none'">
       </div>
 
       <p class="desc">
@@ -300,6 +300,7 @@
     </div>
     <a class="play-btn" href="./tic-tac-toe/">PLAY GAME</a>
   </article>
+
 
   <footer>
     Built for the web • Tap any game to play in your browser
