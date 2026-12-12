@@ -308,7 +308,39 @@
 
   <footer>
     Built for the web • Tap any game to play in your browser
+    <p>Total Website Visits: <span id="visitor-count">Loading...</span></p>
   </footer>
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+    import { getDatabase, ref, update, increment, onValue } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-database.js";
+
+    // Replace with your actual configuration from Project settings
+    const firebaseConfig = {
+      apiKey: "YOUR_API_KEY",
+      authDomain: "free-coins-classic-games.firebaseapp.com",
+      databaseURL: "https://free-coins-classic-games-default-rtdb.firebaseio.com",
+      projectId: "free-coins-classic-games",
+      appId: "YOUR_APP_ID"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = getDatabase(app);
+    const counterRef = ref(db, 'visitor_stats');
+
+    // 1. Increment the visitor count atomically on the server
+    update(counterRef, {
+      count: increment(1)
+    });
+
+    // 2. Listen for the count in real time and display it
+    onValue(counterRef, (snapshot) => {
+      const data = snapshot.val();
+      if (data && data.count) {
+        document.getElementById('visitor-count').innerText = data.count;
+      }
+    });
+  </script>
+
 </body>
 
 </html>
