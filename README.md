@@ -1,39 +1,113 @@
-# PORTFOLIO
-Currently learning Python, Streamlit, and front-end web development while building practical AI-assisted applications.
+# JP | Projects & Applications
+### Personal Portfolio | Portfolio personnel
 
-## ⚡ JavaScript Projects
-#### Progressive Web Apps (PWA) featuring installability without downloading and offline capability through a Service Worker
-🎮 [Tic Tac Toe](https://jpleschar.github.io/tic-tac-toe)
-🚢 [Battleship Game](https://jpleschar.github.io/deep-sea-command)
-⚪ [Neon Pinball Game](https://jpleschar.github.io/pinball-game)
-🔘 [Orbital Pinball Game](https://orbital-vanguard-pinball.ai.studio)
+---
 
+### About Me
 
-♟️ [Magnetic Chess Set](https://magnetic-chess-set.ai.studio)
-"A Chess Set on your smartphone"
+Background in accounting, administration, and chess.
 
-♔📊 [Unofficial Chess ELO Rating Calculator](https://jpleschar.github.io/chess-elo-rating)
-"Applications supporting chess player management and club activities"
+I'm currently exploring programming and web development,
+building practical applications and browser games with
+the assistance of AI tools.
 
+My projects reflect a hands-on learning approach:
+experimenting, testing, debugging, and improving.
 
-## 🐍 Python Projects
-♟️⚔️♟️[CHESS 4-Board Team Match Setup](https://jqivwksvbq3qtzxmldhy4g.streamlit.app)
-"A visual implementation of the written board assignment rules"
+### 🎮 Browser Game Collection
 
-✨ [Animated Kaleidoscope](https://jpleschar.github.io/animated-kaleidoscope/)
+A collection of browser-based games and retro-inspired
+projects designed for desktop and mobile devices.
 
-✊ ✋ ✌️  [Rock Paper Scissors](https://rock-paper-sciapprs-idzbbu35r92efmcnfbheru.streamlit.app/)
-"A Python/Streamlit classic for beginners developers"
+**[🎮 Explore My Game Collection](https://jpleschar.github.io/)**
 
-## Technologies
-- Python / Streamlit
-- HTML/CSS/JS
-- GitHub / VS Code
+Featured games:
+
+- Thunderball! Pinball
+- Neon Pinball
+- V8 Getaway
+- Orbital Vanguard Pinball
+- Deep Sea Command
+- Tic-Tac-Toe
+
+### ♟️ Chess & Practical Applications
+
+- https://magnetic-chess-set.ai.studio/
+- [Chess Elo Rating Calculator](https://jpleschar.github.io/)
+- https://jqivwksvbq3qtzxmldhy4g.streamlit.app/
+
+### 🐍 Python & Other Projects
+
+- https://rock-paper-sciapprs-idzbbu35r92efmcnfbheru.streamlit.app/
+- [Animated Kaleidoscope](https://jpleschar.github.io/)
+
+### 🛠️ Technologies & Tools
+
+- HTML, CSS, JavaScript
+- Python & Streamlit
+- GitHub & VS Code
 - AI-assisted development
 
-# Browser Game Collection
+**My approach:** Learn by building, testing,
+and improving practical projects.
 
-A curated collection of original browser games and retro tributes built with vanilla HTML5 Canvas, JavaScript, and Web Audio — designed for instant play on desktop and mobile devices.
+---
 
-**Play the Full Collection Live:** 
-[https://jpleschar.github.io/](https://jpleschar.github.io/)
+## 🇫🇷 FRANÇAIS
+
+### À propos
+
+Issu des domaines de la comptabilité,
+de l'administration et des échecs, je m'intéresse
+aussi à la programmation et au développement web.
+
+Je développe des applications pratiques et des jeux
+pour navigateur avec l'aide d'outils d'intelligence
+artificielle.
+
+Ma démarche repose sur l'apprentissage par la pratique:
+expérimenter, tester, corriger et améliorer.
+
+### 🎮 Collection de jeux
+
+Une collection de jeux web, comprenant
+des créations originales et des jeux inspirés
+des classiques de l'arcade.
+
+**[🎮 Découvrir ma collection](https://jpleschar.github.io/)**
+
+Quelques réalisations :
+
+- Thunderball! Pinball
+- Neon Pinball
+- V8 Getaway
+- Orbital Vanguard Pinball
+- Deep Sea Command
+- Tic-Tac-Toe
+
+### ♟️ Échecs et applications pratiques
+
+- https://magnetic-chess-set.ai.studio/
+- [Calculateur de classement Elo](https://jpleschar.github.io/)
+- https://jqivwksvbq3qtzxmldhy4g.streamlit.app/
+
+### 🐍 Python et autres projets
+
+- https://rock-paper-sciapprs-idzbbu35r92efmcnfbheru.streamlit.app/
+- [Kaléidoscope animé](https://jpleschar.github.io/)
+
+### 🛠️ Technologies et outils
+
+- HTML, CSS, JavaScript
+- Python et Streamlit
+- GitHub et VS Code
+- Développement assisté par IA
+
+**Ma démarche :** Apprendre en créant des projets
+concrets, en les testant et en les améliorant.
+
+---
+
+### 🔗 Explore My Projects | Découvrir mes projets
+
+**[JP — Browser Game Collection](https://jpleschar.github.io/)**
