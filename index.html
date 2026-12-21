@@ -384,6 +384,19 @@
     });
   </script>
 
+  <script>
+    document.querySelectorAll('.card .thumb').forEach(icon => {
+      icon.style.cursor = 'pointer';
+
+      icon.addEventListener('click', () => {
+        const card = icon.closest('.card');
+        const playButton = card.querySelector('.play-btn');
+
+        if (playButton) playButton.click();
+      });
+    });
+  </script>
+
 </body>
 
 </html>
