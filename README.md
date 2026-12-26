@@ -50,9 +50,7 @@ Featured games:
 
 **My approach:** Learn by building, testing, and improving practical projects.
 
-What V8 Getaway taught me:
-
-"AI built my game in 5 minutes. The next 80 hours taught me why developers aren't going anywhere."
+What V8 Getaway taught me: "AI built my game in 5 minutes. The next 80 hours taught me why developers aren't going anywhere."
 
 ---
 
@@ -68,8 +66,11 @@ Je développe des applications pratiques et des jeux
 pour navigateur avec l'aide d'outils d'intelligence
 artificielle.
 
-Ma démarche repose sur l'apprentissage par la pratique:
-expérimenter, tester, corriger et améliorer.
+Ma démarche : Apprendre en créant, en testant et en améliorant des projets concrets.
+
+Ce que V8 Getaway m’a appris: « L’IA a créé mon jeu en 5 minutes. Les 80 heures qui ont suivi m’ont appris pourquoi les développeurs ne sont pas près de disparaître. »
+
+Cette version conserve le contraste entre la rapidité de l’IA et la réalité du développement, avec une formulation naturelle en français.
 
 ### 🎮 Collection de jeux
 
@@ -105,10 +106,6 @@ Quelques réalisations :
 - Python et Streamlit
 - GitHub et VS Code
 - Développement assisté par IA
-
-**Ma démarche :** Apprendre en créant des projets
-concrets, en les testant et en les améliorant.
-
 ---
 
 ### 🔗 Explore My Projects | Découvrir mes projets
