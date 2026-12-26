@@ -70,8 +70,6 @@ Ma démarche : Apprendre en créant, en testant et en améliorant des projets co
 
 Ce que V8 Getaway m’a appris: « L’IA a créé mon jeu en 5 minutes. Les 80 heures qui ont suivi m’ont appris pourquoi les développeurs ne sont pas près de disparaître. »
 
-Cette version conserve le contraste entre la rapidité de l’IA et la réalité du développement, avec une formulation naturelle en français.
-
 ### 🎮 Collection de jeux
 
 Une collection de jeux web, comprenant
