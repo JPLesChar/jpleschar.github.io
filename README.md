@@ -21,15 +21,6 @@ projects designed for desktop and mobile devices.
 
 **[🎮 Explore My Game Collection](https://jpleschar.github.io/)**
 
-Featured games:
-
-- Thunderball! Pinball
-- Neon Pinball
-- V8 Getaway
-- Orbital Vanguard Pinball
-- Deep Sea Command
-- Tic-Tac-Toe
-
 ### ♟️ Chess & Practical Applications
 
 - https://magnetic-chess-set.ai.studio/
@@ -106,6 +97,3 @@ Quelques réalisations :
 - Développement assisté par IA
 ---
 
-### 🔗 Explore My Projects | Découvrir mes projets
-
-**[JP — Browser Game Collection](https://jpleschar.github.io/)**
