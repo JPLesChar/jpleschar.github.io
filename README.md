@@ -48,8 +48,11 @@ Featured games:
 - GitHub & VS Code
 - AI-assisted development
 
-**My approach:** Learn by building, testing,
-and improving practical projects.
+**My approach:** Learn by building, testing, and improving practical projects.
+
+What V8 Getaway taught me:
+
+"AI built my game in 5 minutes. The next 80 hours taught me why developers aren't going anywhere."
 
 ---
 
